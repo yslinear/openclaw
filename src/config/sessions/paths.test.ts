@@ -113,7 +113,7 @@ describe("session path safety", () => {
   });
 
   it("infers sessionsDir for absolute legacy agent paths when opts are omitted", () => {
-    vi.stubEnv("OPENCLAW_HOME", "/tmp/openclaw");
+    vi.stubEnv("OPENCLAW_STATE_DIR", "/tmp/openclaw/.openclaw");
 
     const resolved = resolveSessionFilePath("sess-1", {
       sessionFile: "/tmp/openclaw/.openclaw/agents/polymarket/sessions/abc-123.jsonl",
